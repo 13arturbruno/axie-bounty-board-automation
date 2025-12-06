@@ -1,0 +1,42 @@
+[
+  {
+    "id": 2,
+    "user": "adele",
+    "email": "adele@gmail.com",
+    "address": "0x123456",
+    "token": "",
+    "password": "adele",
+    "privateKey": "0x12356",
+    "axie-to-feed": 0
+  },
+  {
+    "id": 3,
+    "user": "alison",
+    "email": "alison@gmail.com",
+    "address": "0x123456",
+    "token": "",
+    "password": "alison",
+    "privateKey": "0x12356",
+    "axie-to-feed": 0
+  },
+  {
+    "id": 4,
+    "user": "gideo",
+    "email": "gideo@gmail.com",
+    "address": "0x123456",
+    "token": "",
+    "password": "gideon.adkins.5",
+    "privateKey": "0x12356",
+    "axie-to-feed": 0
+  },
+  {
+    "id": 5,
+    "user": "malach",
+    "email": "malach@gmail.com",
+    "address": "0x123456",
+    "token": "",
+    "password": "malach",
+    "privateKey": "0x12356",
+    "axie-to-feed": 0
+  }
+]

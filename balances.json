@@ -1,0 +1,34 @@
+[
+  {
+    "id": 2,
+    "address": "0x123456",
+    "ronBalance": 0.28,
+    "axsBalance": 0.71,
+    "axiesQuantity": 0.7099914835718737,
+    "cocochocoBalance": 0
+  },
+  {
+    "id": 3,
+    "address": "0x123456",
+    "ronBalance": 3.07,
+    "axsBalance": 0,
+    "axiesQuantity": 0,
+    "cocochocoBalance": 0
+  },
+  {
+    "id": 4,
+    "address": "0x123456",
+    "ronBalance": 0.19,
+    "axsBalance": 1.22,
+    "axiesQuantity": 1.2206666703338631,
+    "cocochocoBalance": 0
+  },
+  {
+    "id": 5,
+    "address": "0x123456",
+    "ronBalance": 0.11,
+    "axsBalance": 1.27,
+    "axiesQuantity": 1.2722478812316311,
+    "cocochocoBalance": 0
+  }
+]
